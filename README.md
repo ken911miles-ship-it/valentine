@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Valentine Card Generator 💝
 
-## Getting Started
+A cute Valentine's card generator that creates personalized links for your loved one!
 
-First, run the development server:
+## Features
+
+- **Personalized Cards**: Enter a name and generate a unique link
+- **Floating Hearts Animation**: Beautiful floating hearts in the background
+- **Playful "No" Button**: The "No" button runs away when you try to click it!
+- **Thank You Card**: Cute heart explosion GIF when they click "Yes"
+- **Mobile Friendly**: Works on both desktop and mobile devices
+- **Soft Pink & White Theme**: Elegant romantic design
+
+## How to Use
+
+1. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
+
+2. **Open http://localhost:3000** in your browser
+
+3. **Enter your girlfriend's name** and click "Generate Valentine Link"
+
+4. **Copy the generated link** and send it to her!
+
+5. When she opens the link, she'll see a beautiful Valentine's card with her name!
+
+## Adding Background Music (Optional)
+
+To add romantic background music:
+
+1. Add an MP3 file named `music.mp3` to the `/public` folder
+2. The music will play softly when the user first clicks on the page
+
+## Deploying
+
+Deploy to Vercel for free:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install -g vercel
+vercel
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Or deploy to any platform that supports Next.js.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Customization
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Colors**: Edit `app/globals.css` to change the color scheme
+- **Messages**: Edit `app/valentine/page.tsx` to customize the messages
+- **GIF**: Change the heart explosion GIF URL in `app/valentine/page.tsx`
 
-## Learn More
+## Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- Next.js 16
+- React 19
+- Tailwind CSS 4
+- TypeScript
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Made with 💗 for Valentine's Day
