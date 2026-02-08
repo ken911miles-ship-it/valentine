@@ -263,7 +263,7 @@ function ValentineCardContent() {
 
   if (showThankYou) {
     return (
-      <div className="min-h-screen flex items-center justify-center p-4 relative overflow-hidden">
+      <div className="min-h-screen flex items-center justify-center px-2 py-4 sm:p-4 relative overflow-hidden">
         <FloatingHearts count={30} />
 
         <audio ref={audioRef} loop>
@@ -271,23 +271,23 @@ function ValentineCardContent() {
         </audio>
 
         <div className="valentine-card thank-you-card card-entrance">
-          <div className="text-5xl mb-4 pulse">💖</div>
+          <div className="text-4xl sm:text-5xl mb-3 sm:mb-4 pulse">💖</div>
 
           <h1
-            className="text-5xl md:text-6xl mb-2 text-pink-700"
+            className="text-4xl sm:text-5xl md:text-6xl mb-2 text-pink-700 break-words"
             style={{ fontFamily: "var(--font-dancing), cursive" }}
           >
             {messages.thankYouHeading}
           </h1>
 
           <p
-            className="text-3xl text-pink-600 mb-4"
+            className="text-xl sm:text-2xl md:text-3xl text-pink-600 mb-3 sm:mb-4 break-words"
             style={{ fontFamily: "var(--font-dancing), cursive" }}
           >
             Thank you, {name}! 💕
           </p>
 
-          <div className="my-4">
+          <div className="my-3 sm:my-4">
             {imageLoading ? (
               <div
                 className="image-skeleton w-full max-w-xs mx-auto"
@@ -303,12 +303,12 @@ function ValentineCardContent() {
             )}
           </div>
 
-          <p className="text-lg text-pink-500 mb-2">
+          <p className="text-base sm:text-lg text-pink-500 mb-2 break-words">
             {messages.thankYouMessage1}
           </p>
 
           <p
-            className="text-2xl text-pink-600 mt-2"
+            className="text-xl sm:text-2xl text-pink-600 mt-2 break-words"
             style={{ fontFamily: "var(--font-dancing), cursive" }}
           >
             {messages.thankYouMessage2}
@@ -332,27 +332,27 @@ function ValentineCardContent() {
       </audio>
 
       <div className="valentine-card card-entrance">
-        <div className="text-5xl mb-4 pulse">💝</div>
+        <div className="text-4xl sm:text-5xl mb-3 sm:mb-4 pulse">💝</div>
 
         <h1
-          className="text-5xl md:text-6xl mb-2 text-pink-600"
+          className="text-4xl sm:text-5xl md:text-6xl mb-2 text-pink-600 break-words"
           style={{ fontFamily: "var(--font-dancing), cursive" }}
         >
           {name}
         </h1>
 
         <h2
-          className="text-3xl md:text-4xl mb-4 text-pink-500"
+          className="text-2xl sm:text-3xl md:text-4xl mb-3 sm:mb-4 text-pink-500 break-words"
           style={{ fontFamily: "var(--font-dancing), cursive" }}
         >
           {messages.question}
         </h2>
 
-        <p className="text-lg text-pink-400 mb-6 leading-relaxed whitespace-pre-line">
+        <p className="text-base sm:text-lg text-pink-400 mb-4 sm:mb-6 leading-relaxed whitespace-pre-line break-words">
           {messages.subtext}
         </p>
 
-        <div className="flex items-center justify-center gap-4 relative h-24">
+        <div className="flex items-center justify-center gap-3 sm:gap-4 relative h-20 sm:h-24">
           <button
             onClick={handleYesClick}
             className="btn-yes pulse"

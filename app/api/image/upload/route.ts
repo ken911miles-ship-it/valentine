@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { uploadEncryptedImage, ensureTTLIndex } from "@/lib/gridfs";
 import type { UploadResponse, UploadError } from "@/types/image";
 
-const MAX_SIZE = 5 * 1024 * 1024; // 5MB
+const MAX_SIZE = 30 * 1024 * 1024; // 5MB
 
 export async function POST(
   request: Request

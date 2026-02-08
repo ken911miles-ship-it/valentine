@@ -258,20 +258,20 @@ export default function Home() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center p-4 relative overflow-hidden">
+    <div className="min-h-screen flex items-center justify-center px-2 py-4 sm:p-4 relative overflow-hidden">
       <FloatingHearts />
 
       <div className="valentine-card card-entrance">
-        <div className="text-6xl mb-6">💝</div>
+        <div className="text-5xl sm:text-6xl mb-4 sm:mb-6">💝</div>
 
         <h1
-          className="text-4xl md:text-5xl mb-4 text-pink-600"
+          className="text-3xl sm:text-4xl md:text-5xl mb-3 sm:mb-4 text-pink-600"
           style={{ fontFamily: "var(--font-dancing), cursive" }}
         >
           Valentine Generator
         </h1>
 
-        <p className="text-gray-600 mb-8 text-lg">
+        <p className="text-gray-600 mb-6 sm:mb-8 text-base sm:text-lg">
           Create a special Valentine&apos;s card for your loved one
         </p>
 
